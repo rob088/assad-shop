@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="Assads Shop – Schaufenster mit Verknüpfung zu Instagram asaad_malik, Content-Maschine für Instagram und X.">
+<title>Assads Shop · Schaufenster &amp; Content-Maschine</title>
+<style>
+:root{--bg:#faf7f2;--card:#fff;--ink:#1d1a17;--muted:#6b645d;--accent:#c2410c;--accent2:#111827;--line:#e8e1d7;--radius:18px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header.top{position:sticky;top:0;z-index:20;background:rgba(250,247,242,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:62px;gap:12px}
+.brand{font-weight:800;letter-spacing:-.02em;text-decoration:none;font-size:1.15rem}
+.brand span{color:var(--accent)}
+.nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;font-size:.95rem}
+.nav ul a{text-decoration:none;color:var(--muted)}
+.nav ul a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 20px;border-radius:999px;border:1px solid transparent;font-weight:600;text-decoration:none;cursor:pointer;font-size:1rem;font-family:inherit}
+.btn-primary{background:linear-gradient(135deg,#f97316,#c2410c);color:#fff}
+.btn-dark{background:var(--accent2);color:#fff}
+.btn-outline{border-color:var(--ink);background:transparent;color:var(--ink)}
+.btn-small{min-height:38px;padding:6px 14px;font-size:.9rem}
+.hero{padding:64px 0 48px}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center}
+.eyebrow{display:inline-block;font-size:.85rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.05;margin:0 0 16px;letter-spacing:-.03em}
+h2{font-size:clamp(1.7rem,3.5vw,2.4rem);margin:0 0 10px;letter-spacing:-.02em}
+.lead{font-size:1.15rem;color:var(--muted);max-width:56ch}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero-art{aspect-ratio:4/5;border-radius:28px;background:linear-gradient(160deg,#fde68a,#fb923c 45%,#7c2d12);position:relative;overflow:hidden;box-shadow:0 30px 60px -30px rgba(124,45,18,.5)}
+.hero-art::before,.hero-art::after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.22)}
+.hero-art::before{width:60%;height:48%;top:14%;left:20%}
+.hero-art::after{width:42%;height:34%;bottom:12%;right:10%;background:rgba(255,255,255,.35)}
+.hero-art .tag{position:absolute;left:18px;bottom:18px;background:#fff;border-radius:14px;padding:10px 14px;font-weight:700;font-size:.95rem}
+section{padding:56px 0;scroll-margin-top:70px}
+.section-head{max-width:64ch;margin-bottom:28px}
+.section-head p{color:var(--muted);margin:0}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.product{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.ph{aspect-ratio:4/3;position:relative;display:flex;align-items:center;justify-content:center}
+.ph span{background:rgba(255,255,255,.85);border-radius:999px;padding:6px 12px;font-size:.8rem;font-weight:700;color:#444}
+.ph.g1{background:linear-gradient(135deg,#fef3c7,#fbbf24)}
+.ph.g2{background:linear-gradient(135deg,#e0f2fe,#7dd3fc)}
+.ph.g3{background:linear-gradient(135deg,#fce7f3,#f9a8d4)}
+.ph.g4{background:linear-gradient(135deg,#dcfce7,#86efac)}
+.ph.g5{background:linear-gradient(135deg,#ede9fe,#c4b5fd)}
+.ph.g6{background:linear-gradient(135deg,#ffedd5,#fdba74)}
+.product .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.badge{align-self:flex-start;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;background:#fef3c7;color:#92400e;border-radius:6px;padding:3px 8px}
+.product h3{margin:0;font-size:1.1rem}
+.product p{margin:0;color:var(--muted);font-size:.95rem;flex:1}
+.price{font-weight:700}
+.product .btn{margin-top:6px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px}
+.cm{display:grid;grid-template-columns:320px 1fr;gap:24px}
+label{display:block;font-weight:600;font-size:.92rem;margin:14px 0 6px}
+input,select,textarea{width:100%;font:inherit;padding:11px 12px;border:1px solid #d6cfc5;border-radius:12px;background:#fff;color:var(--ink)}
+textarea{min-height:110px;resize:vertical}
+.seg{display:flex;gap:8px;background:#f1ebe2;border-radius:999px;padding:4px}
+.seg button{flex:1;border:0;background:transparent;border-radius:999px;min-height:40px;font:inherit;font-weight:600;cursor:pointer;color:var(--muted)}
+.seg button[aria-pressed="true"]{background:#fff;color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.12)}
+.out{display:flex;flex-direction:column;gap:16px}
+.block{border:1px solid var(--line);border-radius:16px;padding:16px;background:#fffdf9}
+.block-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px}
+.block h4{margin:0;font-size:1rem}
+.copy{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font:inherit;font-size:.85rem;cursor:pointer;min-height:36px}
+.copy:hover{border-color:var(--ink)}
+.block .text{white-space:pre-wrap}
+.block ol,.block ul{margin:0;padding-left:20px}
+.block li{margin:6px 0}
+.count{font-size:.8rem;color:var(--muted)}
+.count.warn{color:#b91c1c;font-weight:700}
+.post{border-top:1px dashed var(--line);padding-top:10px;margin-top:10px;display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.post:first-of-type{border-top:0;margin-top:0;padding-top:0}
+.ad-field{margin:8px 0}
+.ad-field b{display:block;font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{background:#f1ebe2;border-radius:999px;padding:4px 10px;font-size:.9rem}
+.empty{color:var(--muted);text-align:center;padding:40px 10px}
+.x-note{font-size:.85rem;color:var(--muted);margin:8px 0 0}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+.contact-mail{display:block;font-size:clamp(1.3rem,3vw,1.9rem);font-weight:800;text-decoration:none;color:var(--accent);word-break:break-all;margin:10px 0 16px}
+.contact-mail:hover{text-decoration:underline}
+form .btn{margin-top:16px;width:100%}
+.legal{padding:40px 0;border-top:1px solid var(--line)}
+.legal h2{font-size:1.4rem}
+.legal p{color:var(--muted)}
+footer{background:#1d1a17;color:#e7e1d9;padding:28px 0;font-size:.95rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{color:#e7e1d9}
+@media (max-width:860px){
+ .hero-grid,.cm,.contact{grid-template-columns:1fr}
+ .hero-art{aspect-ratio:16/10;max-width:520px}
+ .products{grid-template-columns:repeat(2,1fr)}
+ .nav ul{display:none}
+}
+@media (max-width:520px){.products{grid-template-columns:1fr}.panel{padding:18px}section{padding:44px 0}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="#top">Assad<span>s Shop</span></a>
+    <nav aria-label="Hauptnavigation"><ul>
+      <li><a href="#shop">Shop</a></li>
+      <li><a href="#content">Content-Maschine</a></li>
+      <li><a href="#kontakt">Kontakt</a></li>
+    </ul></nav>
+    <a class="btn btn-dark btn-small" href="https://www.instagram.com/asaad_malik/" target="_blank" rel="noopener">@asaad_malik</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Online-Shop · Schaufenster</span>
+      <h1>Assads Shop</h1>
+      <p class="lead">Entdecke die Produkte von Assad. Fragen, Wünsche und Bestellungen laufen direkt über Instagram – schreib einfach eine DM an <strong>@asaad_malik</strong>.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://www.instagram.com/asaad_malik/" target="_blank" rel="noopener">Auf Instagram folgen / shoppen</a>
+        <a class="btn btn-outline" href="#content">Content-Maschine ausprobieren</a>
+      </div>
+    </div>
+    <div class="hero-art" role="img" aria-label="Platzhalter-Grafik für Assads Shop"><div class="tag">Instagram: @asaad_malik</div></div>
+  </div>
+</section>
+
+<section id="shop">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Shop</span>
+      <h2>Unsere Produkte</h2>
+      <p>Die Produkte hier sind Platzhalter und werden später von Assad ersetzt. Preise gibt es auf Anfrage per Instagram-DM.</p>
+    </div>
+    <div class="products" id="products">
+      <article class="product"><div class="ph g1"><span>Bild folgt</span></div><div class="body"><span class="badge">Beispielprodukt – wird von Assad ersetzt</span><h3>Beispielprodukt 1</h3><p>Kurze Beschreibung folgt, sobald Assad seine echten Produkte einträgt.</p><div class="price">Preis: auf Anfrage (€)</div><a class="btn btn-primary" href="https://ig.me/m/asaad_malik" target="_blank" rel="noopener">Per Instagram-DM bestellen</a></div></article>
+      <article class="product"><div class="ph g2"><span>Bild folgt</span></div><div class="body"><span class="badge">Beispielprodukt – wird von Assad ersetzt</span><h3>Beispielprodukt 2</h3><p>Kurze Beschreibung folgt, sobald Assad seine echten Produkte einträgt.</p><div class="price">Preis: auf Anfrage (€)</div><a class="btn btn-primary" href="https://ig.me/m/asaad_malik" target="_blank" rel="noopener">Per Instagram-DM bestellen</a></div></article>
+      <article class="product"><div class="ph g3"><span>Bild folgt</span></div><div class="body"><span class="badge">Beispielprodukt – wird von Assad ersetzt</span><h3>Beispielprodukt 3</h3><p>Kurze Beschreibung folgt, sobald Assad seine echten Produkte einträgt.</p><div class="price">Preis: auf Anfrage (€)</div><a class="btn btn-primary" href="https://ig.me/m/asaad_malik" target="_blank" rel="noopener">Per Instagram-DM bestellen</a></div></article>
+      <article class="product"><div class="ph g4"><span>Bild folgt</span></div><div class="body"><span class="badge">Beispielprodukt – wird von Assad ersetzt</span><h3>Beispielprodukt 4</h3><p>Kurze Beschreibung folgt, sobald Assad seine echten Produkte einträgt.</p><div class="price">Preis: auf Anfrage (€)</div><a class="btn btn-primary" href="https://ig.me/m/asaad_malik" target="_blank" rel="noopener">Per Instagram-DM bestellen</a></div></article>
+      <article class="product"><div class="ph g5"><span>Bild folgt</span></div><div class="body"><span class="badge">Beispielprodukt – wird von Assad ersetzt</span><h3>Beispielprodukt 5</h3><p>Kurze Beschreibung folgt, sobald Assad seine echten Produkte einträgt.</p><div class="price">Preis: auf Anfrage (€)</div><a class="btn btn-primary" href="https://ig.me/m/asaad_malik" target="_blank" rel="noopener">Per Instagram-DM bestellen</a></div></article>
+      <article class="product"><div class="ph g6"><span>Bild folgt</span></div><div class="body"><span class="badge">Beispielprodukt – wird von Assad ersetzt</span><h3>Beispielprodukt 6</h3><p>Kurze Beschreibung folgt, sobald Assad seine echten Produkte einträgt.</p><div class="price">Preis: auf Anfrage (€)</div><a class="btn btn-primary" href="https://ig.me/m/asaad_malik" target="_blank" rel="noopener">Per Instagram-DM bestellen</a></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="content">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Content-Maschine</span>
+      <h2>Texte für Instagram &amp; X in Sekunden</h2>
+      <p>Produkt eingeben, Tonalität und Plattform wählen – die Maschine erstellt Captions, Bildbeschreibungen, Post-Ideen, Hashtags und X-Anzeigen. Alles läuft direkt im Browser, ohne Anmeldung.</p>
+    </div>
+    <div class="panel cm">
+      <form id="cm-form" autocomplete="off">
+        <label for="p-name">Produktname</label>
+        <input id="p-name" name="name" type="text" maxlength="60" placeholder="z. B. Oversized Hoodie">
+        <label for="p-type">Produktart</label>
+        <input id="p-type" name="type" type="text" maxlength="60" placeholder="z. B. Streetwear, Schmuck, Duft">
+        <label for="p-tone">Tonalität</label>
+        <select id="p-tone" name="tone">
+          <option value="casual">Locker</option>
+          <option value="premium">Premium</option>
+          <option value="funny">Lustig</option>
+        </select>
+        <label id="lbl-platform">Plattform</label>
+        <div class="seg" role="group" aria-labelledby="lbl-platform">
+          <button type="button" data-platform="instagram" aria-pressed="true">Instagram</button>
+          <button type="button" data-platform="x" aria-pressed="false">X-Werbung</button>
+        </div>
+        <button class="btn btn-primary" type="submit" style="margin-top:20px;width:100%">Content erstellen</button>
+        <button class="btn btn-outline" type="button" id="cm-again" style="margin-top:10px;width:100%">Neue Variante</button>
+      </form>
+      <div class="out" id="cm-out" aria-live="polite">
+        <div class="empty">Noch kein Content. Fülle links die Felder aus und klicke auf „Content erstellen“.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="kontakt">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Kontakt</span>
+      <h2>Schreib Assad</h2>
+    </div>
+    <div class="contact">
+      <div class="panel">
+        <p style="margin:0;color:var(--muted)">E-Mail direkt an Assad:</p>
+        <a class="contact-mail" href="mailto:asaadmalik786@gmail.com">asaadmalik786@gmail.com</a>
+        <p style="color:var(--muted)">Oder per Instagram-DM:</p>
+        <a class="btn btn-outline" href="https://ig.me/m/asaad_malik" target="_blank" rel="noopener">Instagram-DM an @asaad_malik</a>
+      </div>
+      <form class="panel" id="contact-form">
+        <label for="c-name">Name</label>
+        <input id="c-name" type="text" required maxlength="80">
+        <label for="c-mail">Deine E-Mail</label>
+        <input id="c-mail" type="email" required maxlength="120">
+        <label for="c-msg">Nachricht</label>
+        <textarea id="c-msg" required maxlength="2000"></textarea>
+        <button class="btn btn-dark" type="submit">Nachricht per E-Mail senden</button>
+        <p class="x-note">Öffnet dein E-Mail-Programm mit vorausgefüllter Nachricht an Assad.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="legal" id="impressum">
+  <div class="wrap">
+    <h2>Impressum</h2>
+    <p>Impressum – Angaben folgen</p>
+  </div>
+</section>
+
+<section class="legal" id="datenschutz">
+  <div class="wrap">
+    <h2>Datenschutzerklärung</h2>
+    <p><strong>Allgemein:</strong> Diese Website setzt keine Cookies und nutzt keine Tracking-, Analyse- oder Werbedienste. Die Content-Maschine arbeitet ausschließlich lokal in deinem Browser; Eingaben werden nicht gespeichert oder übertragen.</p>
+    <p><strong>Hosting:</strong> Die Website wird über GitHub Pages (GitHub, Inc.) bereitgestellt. Beim Aufruf verarbeitet GitHub technisch notwendige Daten wie deine IP-Adresse in Server-Logs, um die Seite auszuliefern und die Sicherheit zu gewährleisten. Weitere Informationen findest du in der Datenschutzerklärung von GitHub.</p>
+    <p><strong>Kontakt per E-Mail:</strong> Wenn du uns per E-Mail (mailto-Link oder Kontaktformular) schreibst, werden deine Angaben zur Bearbeitung deiner Anfrage verwendet. Das Kontaktformular öffnet lediglich dein eigenes E-Mail-Programm; es werden keine Daten über die Website versendet.</p>
+    <p><strong>Externe Links:</strong> Links zu Instagram führen zu einem externen Angebot von Meta. Dort gelten die Datenschutzbestimmungen des jeweiligen Anbieters.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 Assad</div>
+    <div><a href="#impressum">Impressum</a> · <a href="#datenschutz">Datenschutz</a></div>
+    <div>Site by R.Brandt Solutions</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var IG = "https://www.instagram.com/asaad_malik/";
+  var T = {
+    casual:{
+      hook:["Hey ihr! 👋","Na, schon gesehen?","Frisch eingetroffen:","Kleiner Tipp von uns:","Heute im Fokus:"],
+      desc:["passt einfach zu allem","macht deinen Alltag ein bisschen schöner","ist genau das Richtige für entspannte Tage","fühlt sich so gut an, wie es aussieht","ist dein neuer Lieblingsbegleiter"],
+      cta:["Schreib uns einfach eine DM 💬","Link in der Bio – oder direkt DM.","Frag uns per DM, wir antworten schnell.","Jetzt per DM bestellen."],
+      x:["{name} ist da 🙌 {type}, die einfach Spaß macht. Fragen? DM an @asaad_malik","Kennt ihr schon {name}? {type} für jeden Tag. Einfach DM schreiben.","Neu bei uns: {name}. Unkompliziert, stylisch, genau dein Ding. #neu"],
+      adh:["{name} – jetzt entdecken","Neu: {name}","{name} für jeden Tag"],
+      adb:["{type}, die zu dir passt. Schau vorbei und schreib uns bei Fragen einfach eine DM.","Lust auf etwas Neues? {name} wartet auf dich – Details gibt's per DM."],
+      adcta:["Jetzt anfragen","Mehr erfahren","Per DM bestellen"]
+    },
+    premium:{
+      hook:["Exklusiv für dich.","Qualität, die man spürt.","Für besondere Momente.","Zeitlos. Ausgewählt.","Ein Statement."],
+      desc:["steht für sorgfältig ausgewählte Qualität","überzeugt durch klare Linien und edles Design","ist ein Stück, das bleibt","verbindet Eleganz mit Anspruch","ist gemacht für Menschen mit Stil"],
+      cta:["Für Details und Bestellung: DM an @asaad_malik.","Persönliche Beratung per DM.","Jetzt unverbindlich per DM anfragen."],
+      x:["{name}: {type} mit Anspruch. Zeitlos, ausgewählt, besonders. Anfragen per DM.","Für alle, die Qualität erkennen: {name}. Jetzt per DM anfragen.","{name} – ein Detail, das den Unterschied macht."],
+      adh:["{name} – Qualität mit Stil","Entdecke {name}","{name}. Zeitlos besonders."],
+      adb:["Ausgewählte {type} für Menschen mit Anspruch. Persönliche Beratung per DM.","{name} überzeugt durch Design und Qualität. Jetzt unverbindlich anfragen."],
+      adcta:["Jetzt anfragen","Beratung anfordern","Mehr erfahren"]
+    },
+    funny:{
+      hook:["Warnung: Suchtgefahr 😄","Okay, wir geben es zu …","Dein Warenkorb hat gerade Herzchen-Augen.","Nicht weiterscrollen! 🚨","Plot-Twist:"],
+      desc:["ist offiziell cooler als dein Montag","macht selbst den Wäschekorb neidisch","sollte eigentlich rezeptpflichtig sein","hat mehr Persönlichkeit als dein letzter Kaffee","ist das Upgrade, von dem dein Kleiderschrank träumt"],
+      cta:["DM schreiben, bevor es jemand anderes tut 😉","Schnell DM schicken – wir beißen nicht.","Bestellen per DM. Wir urteilen nicht."],
+      x:["{name}: offiziell cooler als dein Montag 😄 DM an @asaad_malik","Wir wollten ja bescheiden bleiben, aber {name} ist einfach zu gut.","{name} – 0 Kalorien, 100 % Style. Fragen? DM!"],
+      adh:["{name} – Warnung: Suchtgefahr","{name} macht deinen Tag besser","Probier {name}. Wir wetten, du bleibst."],
+      adb:["{type}, die dich zum Grinsen bringt. Schreib uns eine DM und überzeug dich selbst.","Du brauchst {name} nicht. Aber wollen wirst du es. DM genügt."],
+      adcta:["Okay, zeig mal","Jetzt anfragen","Her damit"]}
+  };
+  var IDEAS = [
+    "Vorher-nachher: So stylst du {name} im Alltag.",
+    "Behind the Scenes: So kommt {name} zu dir.",
+    "Frage an die Community: Wie würdest du {name} kombinieren?",
+    "Nahaufnahme der Details von {name} als Reel.",
+    "Unboxing von {name} in 15 Sekunden.",
+    "3 Gründe, warum {name} dein neuer Favorit wird.",
+    "Kundenstimme zu {name} als Story-Highlight.",
+    "Tagesablauf mit {name}: morgens bis abends.",
+    "Gewinnspiel: Folge @asaad_malik und kommentiere, um {name} zu gewinnen.",
+    "Karussell: {name} in verschiedenen Varianten."
+  ];
+  var VIDEOS = [
+    "6-Sekunden-Clip: Schneller Zoom auf {name}, Text-Einblendung „Jetzt per DM“.",
+    "Stop-Motion: {name} bewegt sich ins Bild, Abschluss mit Logo und @asaad_malik.",
+    "Handkamera-Reel: {name} im Einsatz, am Ende Call-to-Action „Anfragen per DM“.",
+    "Textanimation: 3 kurze Aussagen über {name} im Takt der Musik.",
+    "Split-Screen: Alltag ohne und mit {name}."
+  ];
+  var ALT = [
+    "{name} ({type}) mittig im Bild vor einem hellen, neutralen Hintergrund, weiches Tageslicht.",
+    "Nahaufnahme von {name}: {type} auf einer schlichten Fläche, dezente Schatten, ruhige Farben.",
+    "{name} in Szene gesetzt: {type} vor einem warmen Farbverlauf, moderner und klarer Look.",
+    "Flatlays mit {name} und passenden Accessoires, von oben fotografiert, luftige Anordnung."
+  ];
+  var CAP_EMOJI = {casual:["✨","🙌","💛"],premium:["🖤","◆","🥂"],funny:["😄","🔥","🤪"]};
+  function pick(a){return a[Math.floor(Math.random()*a.length)]}
+  function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+  function fill(s,d){return s.replace(/\{name\}/g,d.name).replace(/\{type\}/g,d.type)}
+  function tag(s){return "#"+s.toLowerCase().replace(/ä/g,"ae").replace(/ö/g,"oe").replace(/ü/g,"ue").replace(/ß/g,"ss").replace(/[^a-z0-9]+/g,"")}
+  function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+
+  function hashtags(d,platform){
+    var base=[tag(d.name),tag(d.type),"#asaadmalik","#assadsshop"].filter(function(t){return t.length>1});
+    var extra = platform==="x" ? ["#neu","#onlineshop","#shopping","#deutschland","#musthave"]
+      : ["#onlineshop","#shoplocal","#instashop","#neuheit","#styleinspo","#musthave","#geschenkidee","#supportsmallbusiness","#deutschland","#mode"];
+    var all=base.concat(shuffle(extra));
+    var seen={},out=[];
+    all.forEach(function(t){if(!seen[t]){seen[t]=1;out.push(t)}});
+    return out.slice(0, platform==="x" ? 4 : 10);
+  }
+  function caption(d){
+    var t=T[d.tone];
+    return pick(t.hook)+"\n\n"+d.name+" "+pick(t.desc)+". "+pick(CAP_EMOJI[d.tone])+"\n\n"+pick(t.cta);
+  }
+  function xpost(d){
+    var tries=0,p;
+    do{p=fill(pick(T[d.tone].x),d);tries++}while(p.length>280&&tries<10);
+    return p.slice(0,280);
+  }
+  function uniqueX(d){
+    var out=[],guard=0;
+    while(out.length<3&&guard<60){var p=xpost(d);if(out.indexOf(p)<0)out.push(p);guard++}
+    while(out.length<3)out.push(xpost(d));
+    return out;
+  }
+
+  var platform="instagram";
+  var form=document.getElementById("cm-form");
+  var out=document.getElementById("cm-out");
+  document.querySelectorAll(".seg button").forEach(function(b){
+    b.addEventListener("click",function(){
+      platform=b.dataset.platform;
+      document.querySelectorAll(".seg button").forEach(function(x){x.setAttribute("aria-pressed",String(x===b))});
+      if(out.dataset.generated)generate();
+    });
+  });
+  function data(){
+    return {name:(document.getElementById("p-name").value.trim()||"dein Produkt"),
+            type:(document.getElementById("p-type").value.trim()||"Produkt"),
+            tone:document.getElementById("p-tone").value};
+  }
+  function block(title,inner,copyText){
+    return '<div class="block"><div class="block-head"><h4>'+esc(title)+'</h4><button type="button" class="copy" data-copy="'+esc(copyText)+'">Kopieren</button></div>'+inner+'</div>';
+  }
+  function renderIG(d){
+    var cap=caption(d), alt=fill(pick(ALT),d);
+    var ideas=shuffle(IDEAS).slice(0,5).map(function(i){return fill(i,d)});
+    var tags=hashtags(d,"instagram");
+    return block("Instagram-Caption",'<div class="text">'+esc(cap)+'</div>',cap)
+      +block("Bildbeschreibung (Alt-Text)",'<div class="text">'+esc(alt)+'</div>',alt)
+      +block("5 Post-Ideen","<ol>"+ideas.map(function(i){return "<li>"+esc(i)+"</li>"}).join("")+"</ol>",ideas.map(function(i,n){return (n+1)+". "+i}).join("\n"))
+      +block("Hashtags",'<div class="tags">'+tags.map(function(t){return "<span>"+esc(t)+"</span>"}).join("")+"</div>",tags.join(" "));
+  }
+  function renderX(d){
+    var posts=uniqueX(d);
+    var postsHtml=posts.map(function(p){
+      return '<div class="post"><div class="text">'+esc(p)+'<div class="count'+(p.length>280?" warn":"")+'">'+p.length+' / 280 Zeichen</div></div><button type="button" class="copy" data-copy="'+esc(p)+'">Kopieren</button></div>';
+    }).join("");
+    var t=T[d.tone];
+    var h=fill(pick(t.adh),d), b=fill(pick(t.adb),d), c=pick(t.adcta);
+    var adText="Headline: "+h+"\nText: "+b+"\nCall-to-Action: "+c;
+    var adHtml='<div class="ad-field"><b>Headline</b>'+esc(h)+'</div><div class="ad-field"><b>Text</b>'+esc(b)+'</div><div class="ad-field"><b>Call-to-Action</b>'+esc(c)+'</div>';
+    var tags=hashtags(d,"x");
+    var vids=shuffle(VIDEOS).slice(0,3).map(function(v){return fill(v,d)});
+    return block("3 kurze X-Posts",postsHtml,posts.join("\n\n"))
+      +block("X-Anzeigentext",adHtml,adText)
+      +block("Hashtags",'<div class="tags">'+tags.map(function(x){return "<span>"+esc(x)+"</span>"}).join("")+"</div>",tags.join(" "))
+      +block("3 kurze Video-Ideen","<ol>"+vids.map(function(v){return "<li>"+esc(v)+"</li>"}).join("")+"</ol>",vids.map(function(v,n){return (n+1)+". "+v}).join("\n"));
+  }
+  function generate(){
+    var d=data();
+    out.innerHTML = platform==="x" ? renderX(d) : renderIG(d);
+    out.dataset.generated="1";
+    out.dataset.platform=platform;
+  }
+  form.addEventListener("submit",function(e){e.preventDefault();generate()});
+  document.getElementById("cm-again").addEventListener("click",generate);
+  out.addEventListener("click",function(e){
+    var b=e.target.closest(".copy"); if(!b)return;
+    var txt=b.dataset.copy;
+    function done(){var o=b.textContent;b.textContent="Kopiert ✓";setTimeout(function(){b.textContent=o},1500)}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,fallback)}else fallback();
+    function fallback(){var ta=document.createElement("textarea");ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand("copy")}catch(_){}document.body.removeChild(ta);done()}
+  });
+
+  document.getElementById("contact-form").addEventListener("submit",function(e){
+    e.preventDefault();
+    var n=document.getElementById("c-name").value.trim();
+    var m=document.getElementById("c-mail").value.trim();
+    var msg=document.getElementById("c-msg").value.trim();
+    var subject="Anfrage über Assads Shop von "+n;
+    var body=msg+"\n\n---\nName: "+n+"\nE-Mail: "+m;
+    window.location.href="mailto:asaadmalik786@gmail.com?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body);
+  });
+})();
+</script>
+</body>
+</html>
